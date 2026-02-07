@@ -1,5 +1,5 @@
 [project]
-name = "fewsats-mcp"
+name = "iflow-mcp_fewsats-fewsats-mcp"
 version = "0.1.6"
 description = "Fewsats MCP server"
 readme = "README.md"
@@ -15,3 +15,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 fewsats-mcp = "fewsats_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fewsats_mcp"]
